@@ -1,0 +1,730 @@
+# Gridiron Coaching Community File - FBS + FCS + Conference Logos
+# Use as a user-imported/community file only. Do not bundle this as official licensed app content.
+# Team format:
+# Name, Mascot, Abbr, Conference, LogoURL
+# PrimaryHex, SecondaryHex, Prestige, State, Pipelines;
+
+# CONFERENCES
+ACC, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/acc.png
+American, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/american.png
+Big 12, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/big12.png
+Big Ten, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/bigten.png
+Conference USA, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/cusa.png
+MAC, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/mac.png
+Mountain West, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/mwc.png
+Pac-12, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/pac12.png
+SEC, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/sec.png
+Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/sunbelt.png
+
+Big Sky, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/bigsky.png
+CAA, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/caa.png
+Ivy League, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/ivy.png
+MEAC, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/meac.png
+Missouri Valley, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/mvfc.png
+Southern, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/socon.png
+SWAC, https://a.espncdn.com/i/teamlogos/ncaa_conf/500/swac.png
+
+# TEAMS
+Boston College, Eagles, BC, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/103.png
+8C1515, B29D6C, 79, MA, Northeast.MA;
+
+California, Golden Bears, CAL, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/25.png
+003262, FDB515, 78, CA, West.CA;
+
+Clemson, Tigers, CLEM, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/228.png
+F56600, 522D80, 92, SC, Southeast.SC;
+
+Duke, Blue Devils, DUKE, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/150.png
+00539B, FFFFFF, 78, NC, Southeast.NC;
+
+Florida State, Seminoles, FSU, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/52.png
+782F40, CEB888, 90, FL, Southeast.FL;
+
+Georgia Tech, Yellow Jackets, GT, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/59.png
+B3A369, 003057, 78, GA, Southeast.GA;
+
+Louisville, Cardinals, LOU, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/97.png
+AD0000, 000000, 82, KY, Southeast.KY;
+
+Miami, Hurricanes, MIA, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png
+F47321, 005030, 87, FL, Southeast.FL;
+
+NC State, Wolfpack, NCST, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/152.png
+CC0000, 000000, 81, NC, Southeast.NC;
+
+North Carolina, Tar Heels, UNC, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/153.png
+7BAFD4, FFFFFF, 83, NC, Southeast.NC;
+
+Pittsburgh, Panthers, PITT, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/221.png
+003594, FFB81C, 80, PA, Northeast.PA;
+
+SMU, Mustangs, SMU, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png
+CC0035, 0033A0, 82, TX, Texas.TX;
+
+Stanford, Cardinal, STAN, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/24.png
+8C1515, FFFFFF, 78, CA, West.CA;
+
+Syracuse, Orange, SYR, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/183.png
+D44500, 0A2240, 78, NY, Northeast.NY;
+
+Virginia, Cavaliers, UVA, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/258.png
+232D4B, F84C1E, 78, VA, MidAtlantic.VA;
+
+Virginia Tech, Hokies, VT, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/259.png
+630031, CF4420, 82, VA, MidAtlantic.VA;
+
+Wake Forest, Demon Deacons, WAKE, ACC, https://a.espncdn.com/i/teamlogos/ncaa/500/154.png
+9E7E38, 000000, 76, NC, Southeast.NC;
+
+Army, Black Knights, ARMY, American, https://a.espncdn.com/i/teamlogos/ncaa/500/349.png
+000000, D4BF91, 79, NY, Northeast.NY;
+
+Charlotte, 49ers, CHAR, American, https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png
+046A38, B9975B, 66, NC, Southeast.NC;
+
+East Carolina, Pirates, ECU, American, https://a.espncdn.com/i/teamlogos/ncaa/500/151.png
+592A8A, FDC82F, 73, NC, Southeast.NC;
+
+Florida Atlantic, Owls, FAU, American, https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png
+003366, CC0000, 67, FL, Southeast.FL;
+
+Memphis, Tigers, MEM, American, https://a.espncdn.com/i/teamlogos/ncaa/500/235.png
+003087, 898D8D, 78, TN, Southeast.TN;
+
+Navy, Midshipmen, NAVY, American, https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png
+00205B, C5B783, 75, MD, MidAtlantic.MD;
+
+North Texas, Mean Green, UNT, American, https://a.espncdn.com/i/teamlogos/ncaa/500/249.png
+00853E, FFFFFF, 70, TX, Texas.TX;
+
+Rice, Owls, RICE, American, https://a.espncdn.com/i/teamlogos/ncaa/500/242.png
+00205B, C1C6C8, 66, TX, Texas.TX;
+
+South Florida, Bulls, USF, American, https://a.espncdn.com/i/teamlogos/ncaa/500/58.png
+006747, CFC493, 72, FL, Southeast.FL;
+
+Temple, Owls, TEMP, American, https://a.espncdn.com/i/teamlogos/ncaa/500/218.png
+9D2235, FFFFFF, 67, PA, Northeast.PA;
+
+Tulane, Green Wave, TULN, American, https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png
+006747, 3B99D8, 78, LA, Southeast.LA;
+
+Tulsa, Golden Hurricane, TLSA, American, https://a.espncdn.com/i/teamlogos/ncaa/500/202.png
+002D72, C8102E, 66, OK, Southwest.OK;
+
+UAB, Blazers, UAB, American, https://a.espncdn.com/i/teamlogos/ncaa/500/5.png
+1E6B52, A3AA83, 68, AL, Southeast.AL;
+
+UTSA, Roadrunners, UTSA, American, https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png
+0C2340, F15A22, 74, TX, Texas.TX;
+
+Illinois, Fighting Illini, ILL, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/356.png
+13294B, FF5F05, 80, IL, Midwest.IL;
+
+Indiana, Hoosiers, IU, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/84.png
+990000, FFFFFF, 93, IN, Midwest.IN;
+
+Iowa, Hawkeyes, IOWA, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png
+000000, FFCD00, 84, IA, Midwest.IA;
+
+Maryland, Terrapins, MD, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/120.png
+E03A3E, FFD520, 79, MD, MidAtlantic.MD;
+
+Michigan, Wolverines, MICH, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/130.png
+00274C, FFCB05, 94, MI, Midwest.MI;
+
+Michigan State, Spartans, MSU, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/127.png
+18453B, FFFFFF, 83, MI, Midwest.MI;
+
+Minnesota, Golden Gophers, MINN, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/135.png
+7A0019, FFCC33, 80, MN, Midwest.MN;
+
+Nebraska, Cornhuskers, NEB, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/158.png
+E41C38, FFFFFF, 86, NE, Midwest.NE;
+
+Northwestern, Wildcats, NW, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/77.png
+4E2A84, FFFFFF, 76, IL, Midwest.IL;
+
+Ohio State, Buckeyes, OSU, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/194.png
+BB0000, 666666, 98, OH, Midwest.OH;
+
+Oregon, Ducks, ORE, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png
+154733, FEE123, 95, OR, West.OR;
+
+Penn State, Nittany Lions, PSU, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/213.png
+1E407C, FFFFFF, 94, PA, Northeast.PA;
+
+Purdue, Boilermakers, PUR, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png
+CEB888, 000000, 78, IN, Midwest.IN;
+
+Rutgers, Scarlet Knights, RUT, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/164.png
+CC0033, 000000, 76, NJ, Northeast.NJ;
+
+UCLA, Bruins, UCLA, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/26.png
+2774AE, FFD100, 83, CA, West.CA;
+
+USC, Trojans, USC, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/30.png
+990000, FFC72C, 91, CA, West.CA;
+
+Washington, Huskies, WASH, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/264.png
+4B2E83, B7A57A, 88, WA, West.WA;
+
+Wisconsin, Badgers, WISC, Big Ten, https://a.espncdn.com/i/teamlogos/ncaa/500/275.png
+C5050C, FFFFFF, 86, WI, Midwest.WI;
+
+Arizona, Wildcats, ARIZ, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/12.png
+003366, CC0033, 80, AZ, Southwest.AZ;
+
+Arizona State, Sun Devils, ASU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/9.png
+8C1D40, FFC627, 81, AZ, Southwest.AZ;
+
+Baylor, Bears, BAY, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/239.png
+154734, FFB81C, 82, TX, Texas.TX;
+
+BYU, Cougars, BYU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/252.png
+002E5D, FFFFFF, 84, UT, West.UT;
+
+Cincinnati, Bearcats, CIN, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/2132.png
+E00122, 000000, 78, OH, Midwest.OH;
+
+Colorado, Buffaloes, COLO, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/38.png
+CFB87C, 000000, 83, CO, West.CO;
+
+Houston, Cougars, HOU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/248.png
+C8102E, FFFFFF, 76, TX, Texas.TX;
+
+Iowa State, Cyclones, ISU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/66.png
+C8102E, F1BE48, 82, IA, Midwest.IA;
+
+Kansas, Jayhawks, KU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/2305.png
+0051BA, E8000D, 78, KS, Midwest.KS;
+
+Kansas State, Wildcats, KSU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/2306.png
+512888, FFFFFF, 84, KS, Midwest.KS;
+
+Oklahoma State, Cowboys, OKST, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/197.png
+FF7300, 000000, 84, OK, Southwest.OK;
+
+TCU, Horned Frogs, TCU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/2628.png
+4D1979, FFFFFF, 84, TX, Texas.TX;
+
+Texas Tech, Red Raiders, TTU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png
+CC0000, 000000, 84, TX, Texas.TX;
+
+UCF, Knights, UCF, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png
+BA9B37, 000000, 80, FL, Southeast.FL;
+
+Utah, Utes, UTAH, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/254.png
+CC0000, FFFFFF, 88, UT, West.UT;
+
+West Virginia, Mountaineers, WVU, Big 12, https://a.espncdn.com/i/teamlogos/ncaa/500/277.png
+002855, EAAA00, 82, WV, MidAtlantic.WV;
+
+Delaware, Blue Hens, DEL, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/48.png
+00539F, FFD200, 65, DE, MidAtlantic.DE;
+
+FIU, Panthers, FIU, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png
+081E3F, B6862C, 64, FL, Southeast.FL;
+
+Jacksonville State, Gamecocks, JVST, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/55.png
+CC0000, 000000, 69, AL, Southeast.AL;
+
+Kennesaw State, Owls, KENN, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/338.png
+FDB515, 000000, 62, GA, Southeast.GA;
+
+Liberty, Flames, LIB, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png
+002D62, C41230, 77, VA, MidAtlantic.VA;
+
+Louisiana Tech, Bulldogs, LT, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png
+002F8B, E31B23, 70, LA, Southeast.LA;
+
+Middle Tennessee, Blue Raiders, MTSU, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png
+0066CC, FFFFFF, 68, TN, Southeast.TN;
+
+Missouri State, Bears, MOST, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png
+5E0009, FFFFFF, 62, MO, Midwest.MO;
+
+New Mexico State, Aggies, NMSU, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/166.png
+861F41, FFFFFF, 66, NM, Southwest.NM;
+
+Sam Houston, Bearkats, SHSU, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png
+F58220, FFFFFF, 66, TX, Texas.TX;
+
+UTEP, Miners, UTEP, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/2638.png
+041E42, FF8200, 67, TX, Texas.TX;
+
+Western Kentucky, Hilltoppers, WKU, C-USA, https://a.espncdn.com/i/teamlogos/ncaa/500/98.png
+C60C30, FFFFFF, 72, KY, Southeast.KY;
+
+Akron, Zips, AKR, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2006.png
+041E42, A89968, 61, OH, Midwest.OH;
+
+Ball State, Cardinals, BALL, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2050.png
+BA0C2F, FFFFFF, 64, IN, Midwest.IN;
+
+Bowling Green, Falcons, BGSU, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/189.png
+4F2C1D, FF7300, 65, OH, Midwest.OH;
+
+Buffalo, Bulls, BUFF, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png
+005BBB, FFFFFF, 66, NY, Northeast.NY;
+
+Central Michigan, Chippewas, CMU, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png
+6A0032, FFC82E, 66, MI, Midwest.MI;
+
+Eastern Michigan, Eagles, EMU, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2199.png
+006633, FFFFFF, 63, MI, Midwest.MI;
+
+Kent State, Golden Flashes, KENT, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2309.png
+002664, EAAB00, 61, OH, Midwest.OH;
+
+Massachusetts, Minutemen, UMASS, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/113.png
+971B2F, FFFFFF, 63, MA, Northeast.MA;
+
+Miami Ohio, RedHawks, M-OH, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/193.png
+C41230, FFFFFF, 70, OH, Midwest.OH;
+
+Northern Illinois, Huskies, NIU, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png
+BA0C2F, 000000, 68, IL, Midwest.IL;
+
+Ohio, Bobcats, OHIO, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/195.png
+00694E, FFFFFF, 69, OH, Midwest.OH;
+
+Toledo, Rockets, TOL, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png
+15397F, FFDA00, 70, OH, Midwest.OH;
+
+Western Michigan, Broncos, WMU, MAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2711.png
+6C4023, B5A167, 66, MI, Midwest.MI;
+
+Air Force, Falcons, AFA, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/2005.png
+003087, 8A8D8F, 74, CO, West.CO;
+
+Boise State, Broncos, BSU, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/68.png
+0033A0, D64309, 86, ID, West.ID;
+
+Colorado State, Rams, CSU, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/36.png
+1E4D2B, C8C372, 70, CO, West.CO;
+
+Fresno State, Bulldogs, FRES, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/278.png
+C41230, 002E6D, 75, CA, West.CA;
+
+Hawaii, Rainbow Warriors, HAW, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/62.png
+024731, C8C8C8, 68, HI, West.HI;
+
+Nevada, Wolf Pack, NEV, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/2440.png
+003366, 807F84, 66, NV, West.NV;
+
+New Mexico, Lobos, UNM, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/167.png
+BA0C2F, A7A8AA, 64, NM, Southwest.NM;
+
+San Diego State, Aztecs, SDSU, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/21.png
+A6192E, 000000, 74, CA, West.CA;
+
+San Jose State, Spartans, SJSU, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/23.png
+0055A2, E5A823, 68, CA, West.CA;
+
+UNLV, Rebels, UNLV, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/2439.png
+CF0A2C, 666666, 73, NV, West.NV;
+
+Utah State, Aggies, USU, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/328.png
+0F2439, FFFFFF, 70, UT, West.UT;
+
+Wyoming, Cowboys, WYO, Mountain West, https://a.espncdn.com/i/teamlogos/ncaa/500/2751.png
+492F24, FFC425, 69, WY, West.WY;
+
+Oregon State, Beavers, ORST, Pac-12, https://a.espncdn.com/i/teamlogos/ncaa/500/204.png
+DC4405, 000000, 80, OR, West.OR;
+
+Washington State, Cougars, WSU, Pac-12, https://a.espncdn.com/i/teamlogos/ncaa/500/265.png
+981E32, 5E6A71, 80, WA, West.WA;
+
+Alabama, Crimson Tide, ALA, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/333.png
+9E1B32, FFFFFF, 98, AL, Southeast.AL;
+
+Arkansas, Razorbacks, ARK, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/8.png
+9D2235, FFFFFF, 82, AR, Southeast.AR;
+
+Auburn, Tigers, AUB, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/2.png
+0C2340, F26522, 87, AL, Southeast.AL;
+
+Florida, Gators, FLA, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/57.png
+0021A5, FA4616, 89, FL, Southeast.FL;
+
+Georgia, Bulldogs, UGA, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/61.png
+BA0C2F, 000000, 98, GA, Southeast.GA;
+
+Kentucky, Wildcats, UK, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/96.png
+0033A0, FFFFFF, 82, KY, Southeast.KY;
+
+LSU, Tigers, LSU, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/99.png
+461D7C, FDD023, 94, LA, Southeast.LA;
+
+Mississippi State, Bulldogs, MSST, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/344.png
+660000, FFFFFF, 78, MS, Southeast.MS;
+
+Missouri, Tigers, MIZ, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/142.png
+F1B82D, 000000, 84, MO, Midwest.MO;
+
+Oklahoma, Sooners, OU, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/201.png
+841617, FFFFFF, 94, OK, Southwest.OK;
+
+Ole Miss, Rebels, MISS, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/145.png
+CE1126, 14213D, 86, MS, Southeast.MS;
+
+South Carolina, Gamecocks, SC, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png
+73000A, 000000, 84, SC, Southeast.SC;
+
+Tennessee, Volunteers, TENN, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png
+FF8200, FFFFFF, 91, TN, Southeast.TN;
+
+Texas, Longhorns, TEX, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/251.png
+BF5700, FFFFFF, 97, TX, Texas.TX;
+
+Texas A&M, Aggies, TAMU, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/245.png
+500000, FFFFFF, 90, TX, Texas.TX;
+
+Vanderbilt, Commodores, VAN, SEC, https://a.espncdn.com/i/teamlogos/ncaa/500/238.png
+866D4B, 000000, 76, TN, Southeast.TN;
+
+Appalachian State, Mountaineers, APP, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png
+FFCC00, 000000, 76, NC, Southeast.NC;
+
+Arkansas State, Red Wolves, ARST, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png
+CC092F, 000000, 68, AR, Southeast.AR;
+
+Coastal Carolina, Chanticleers, CCU, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/324.png
+006F71, A27752, 70, SC, Southeast.SC;
+
+Georgia Southern, Eagles, GASO, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/290.png
+041E42, A99260, 70, GA, Southeast.GA;
+
+Georgia State, Panthers, GSU, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png
+0039A6, C60C30, 67, GA, Southeast.GA;
+
+James Madison, Dukes, JMU, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/256.png
+450084, CBB677, 76, VA, MidAtlantic.VA;
+
+Louisiana, Ragin Cajuns, ULL, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/309.png
+CE181E, 000000, 72, LA, Southeast.LA;
+
+Marshall, Thundering Herd, MRSH, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/276.png
+00B140, 000000, 73, WV, MidAtlantic.WV;
+
+Old Dominion, Monarchs, ODU, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/295.png
+003057, 7C878E, 67, VA, MidAtlantic.VA;
+
+South Alabama, Jaguars, USA, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/6.png
+00205B, BF0D3E, 68, AL, Southeast.AL;
+
+Southern Miss, Golden Eagles, USM, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png
+000000, FFC72C, 69, MS, Southeast.MS;
+
+Texas State, Bobcats, TXST, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/326.png
+501214, B3A369, 69, TX, Texas.TX;
+
+Troy, Trojans, TROY, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png
+8A2432, FFFFFF, 72, AL, Southeast.AL;
+
+UL Monroe, Warhawks, ULM, Sun Belt, https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png
+840029, FDB913, 64, LA, Southeast.LA;
+
+Notre Dame, Fighting Irish, ND, Independent, https://a.espncdn.com/i/teamlogos/ncaa/500/87.png
+0C2340, C99700, 97, IN, Midwest.IN;
+
+UConn, Huskies, UCONN, Independent, https://a.espncdn.com/i/teamlogos/ncaa/500/41.png
+000E2F, FFFFFF, 66, CT, Northeast.CT;
+
+
+
+Eastern Washington, Eagles, EWU, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/331.png
+A10022, FFFFFF, 68, WA, West.WA;
+
+Idaho, Vandals, IDHO, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/70.png
+B3A369, 000000, 74, ID, West.ID;
+
+Idaho State, Bengals, IDST, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/304.png
+F47920, 000000, 58, ID, West.ID;
+
+Montana, Grizzlies, MONT, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/149.png
+6A0032, C5B783, 82, MT, West.MT;
+
+Montana State, Bobcats, MTST, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/147.png
+003A70, B3A369, 84, MT, West.MT;
+
+Northern Arizona, Lumberjacks, NAU, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png
+003466, FDB515, 63, AZ, Southwest.AZ;
+
+Northern Colorado, Bears, UNCO, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png
+013C65, FDB913, 55, CO, West.CO;
+
+Portland State, Vikings, PRST, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png
+154734, FFFFFF, 56, OR, West.OR;
+
+UC Davis, Aggies, UCD, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/302.png
+022851, FFBF00, 73, CA, West.CA;
+
+Weber State, Wildcats, WEB, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png
+4B2682, FFFFFF, 72, UT, West.UT;
+
+Cal Poly, Mustangs, CP, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/13.png
+154734, C69214, 56, CA, West.CA;
+
+Sacramento State, Hornets, SAC, Big Sky, https://a.espncdn.com/i/teamlogos/ncaa/500/16.png
+043927, C4B581, 75, CA, West.CA;
+
+Albany, Great Danes, ALB, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/399.png
+46166B, EEB211, 67, NY, Northeast.NY;
+
+Campbell, Fighting Camels, CAMP, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png
+F58025, 000000, 56, NC, Southeast.NC;
+
+Elon, Phoenix, ELON, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png
+73000A, B59A57, 62, NC, Southeast.NC;
+
+Hampton, Pirates, HAMP, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png
+0057B8, FFFFFF, 56, VA, MidAtlantic.VA;
+
+Maine, Black Bears, ME, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/311.png
+003263, 7C878E, 62, ME, Northeast.ME;
+
+Monmouth, Hawks, MONM, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png
+003B5C, FFFFFF, 61, NJ, Northeast.NJ;
+
+New Hampshire, Wildcats, UNH, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/160.png
+003591, FFFFFF, 68, NH, Northeast.NH;
+
+North Carolina A&T, Aggies, NCAT, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png
+FDB927, 0033A0, 61, NC, Southeast.NC;
+
+Rhode Island, Rams, URI, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/227.png
+68ABE8, 002147, 66, RI, Northeast.RI;
+
+Richmond, Spiders, RICH, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/257.png
+000066, CC0000, 70, VA, MidAtlantic.VA;
+
+Towson, Tigers, TOW, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/119.png
+FFBB00, 000000, 62, MD, MidAtlantic.MD;
+
+Villanova, Wildcats, NOVA, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/222.png
+00205B, 13B5EA, 72, PA, Northeast.PA;
+
+William & Mary, Tribe, W&M, CAA, https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png
+115740, B9975B, 72, VA, MidAtlantic.VA;
+
+Illinois State, Redbirds, ILST, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/2287.png
+CE1126, FFFFFF, 69, IL, Midwest.IL;
+
+Indiana State, Sycamores, INST, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/282.png
+0142BC, FFFFFF, 54, IN, Midwest.IN;
+
+Murray State, Racers, MURR, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/93.png
+002144, ECAC00, 53, KY, Southeast.KY;
+
+North Dakota, Fighting Hawks, UND, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/155.png
+009A44, 000000, 72, ND, Midwest.ND;
+
+North Dakota State, Bison, NDSU, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png
+0A5640, FFC72C, 92, ND, Midwest.ND;
+
+Northern Iowa, Panthers, UNI, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/2460.png
+4B116F, FFCC00, 72, IA, Midwest.IA;
+
+South Dakota, Coyotes, USD, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/233.png
+D50032, FFFFFF, 73, SD, Midwest.SD;
+
+South Dakota State, Jackrabbits, SDSU, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/2571.png
+0033A0, FFD100, 94, SD, Midwest.SD;
+
+Youngstown State, Penguins, YSU, MVFC, https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png
+C8102E, FFFFFF, 68, OH, Midwest.OH;
+
+Chattanooga, Mocs, CHAT, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/236.png
+00386B, F2A900, 66, TN, Southeast.TN;
+
+The Citadel, Bulldogs, CIT, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/2128.png
+3975B7, FFFFFF, 58, SC, Southeast.SC;
+
+East Tennessee State, Buccaneers, ETSU, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png
+041E42, FFC72C, 62, TN, Southeast.TN;
+
+Furman, Paladins, FUR, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/231.png
+582C83, FFFFFF, 72, SC, Southeast.SC;
+
+Mercer, Bears, MER, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png
+F76800, 000000, 69, GA, Southeast.GA;
+
+Samford, Bulldogs, SAM, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png
+00205B, C8102E, 67, AL, Southeast.AL;
+
+VMI, Keydets, VMI, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/2678.png
+AE122A, FFD200, 55, VA, MidAtlantic.VA;
+
+Western Carolina, Catamounts, WCU, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png
+592C88, B9975B, 66, NC, Southeast.NC;
+
+Wofford, Terriers, WOF, SoCon, https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png
+886E4C, 000000, 63, SC, Southeast.SC;
+
+Abilene Christian, Wildcats, ACU, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png
+4B0082, FFFFFF, 66, TX, Texas.TX;
+
+Austin Peay, Governors, APSU, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png
+BA0C2F, FFFFFF, 63, TN, Southeast.TN;
+
+Central Arkansas, Bears, UCA, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png
+4F2D7F, A7A8AA, 65, AR, Southeast.AR;
+
+Eastern Kentucky, Colonels, EKU, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png
+862633, FFFFFF, 65, KY, Southeast.KY;
+
+North Alabama, Lions, UNA, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png
+46166B, FDB515, 57, AL, Southeast.AL;
+
+Southern Utah, Thunderbirds, SUU, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/253.png
+CF102D, 000000, 60, UT, West.UT;
+
+Stephen F. Austin, Lumberjacks, SFA, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2617.png
+4A0D67, FFFFFF, 66, TX, Texas.TX;
+
+Tarleton State, Texans, TAR, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2627.png
+4B0082, FFFFFF, 71, TX, Texas.TX;
+
+Utah Tech, Trailblazers, UTU, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png
+BA1C21, 00205B, 56, UT, West.UT;
+
+West Georgia, Wolves, UWG, UAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png
+BA0C2F, 003A70, 54, GA, Southeast.GA;
+
+Charleston Southern, Buccaneers, CHSO, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png
+002855, A89968, 53, SC, Southeast.SC;
+
+Eastern Illinois, Panthers, EIU, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png
+004B8D, B5B5B5, 56, IL, Midwest.IL;
+
+Gardner-Webb, Runnin Bulldogs, GWU, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png
+D50032, 000000, 60, NC, Southeast.NC;
+
+Lindenwood, Lions, LIND, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png
+000000, C5B783, 54, MO, Midwest.MO;
+
+Southeast Missouri State, Redhawks, SEMO, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png
+D71920, 000000, 65, MO, Midwest.MO;
+
+Tennessee State, Tigers, TNST, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png
+00539B, FFFFFF, 60, TN, Southeast.TN;
+
+Tennessee Tech, Golden Eagles, TNTC, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png
+512D6D, FFC72C, 55, TN, Southeast.TN;
+
+UT Martin, Skyhawks, UTM, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png
+F77F00, 00205B, 64, TN, Southeast.TN;
+
+Western Illinois, Leathernecks, WIU, Big South-OVC, https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png
+663399, FFD200, 53, IL, Midwest.IL;
+
+Houston Christian, HCU, HCU, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2277.png
+0A2240, F47B20, 53, TX, Texas.TX;
+
+Incarnate Word, Cardinals, UIW, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2916.png
+BA0C2F, 000000, 74, TX, Texas.TX;
+
+Lamar, Cardinals, LAM, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2320.png
+DC0032, FFFFFF, 56, TX, Texas.TX;
+
+McNeese, Cowboys, MCN, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2377.png
+00529B, FFC20E, 62, LA, Southeast.LA;
+
+Nicholls, Colonels, NICH, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2447.png
+D71920, 555555, 60, LA, Southeast.LA;
+
+Northwestern State, Demons, NWST, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2466.png
+4B0082, F58025, 54, LA, Southeast.LA;
+
+Southeastern Louisiana, Lions, SELA, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png
+006747, FFC72C, 63, LA, Southeast.LA;
+
+Texas A&M Commerce, Lions, TAMC, Southland, https://a.espncdn.com/i/teamlogos/ncaa/500/2837.png
+004B8D, FDB515, 54, TX, Texas.TX;
+
+Brown, Bears, BRWN, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/225.png
+4E3629, FFFFFF, 58, RI, Northeast.RI;
+
+Columbia, Lions, COL, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/171.png
+75AADB, FFFFFF, 57, NY, Northeast.NY;
+
+Cornell, Big Red, CORN, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/172.png
+B31B1B, FFFFFF, 58, NY, Northeast.NY;
+
+Dartmouth, Big Green, DART, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/159.png
+00693E, FFFFFF, 64, NH, Northeast.NH;
+
+Harvard, Crimson, HARV, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/108.png
+A51C30, FFFFFF, 66, MA, Northeast.MA;
+
+Penn, Quakers, PENN, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/219.png
+011F5B, 990000, 63, PA, Northeast.PA;
+
+Princeton, Tigers, PRIN, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/163.png
+FF8F00, 000000, 66, NJ, Northeast.NJ;
+
+Yale, Bulldogs, YALE, Ivy League, https://a.espncdn.com/i/teamlogos/ncaa/500/43.png
+00356B, FFFFFF, 65, CT, Northeast.CT;
+
+Holy Cross, Crusaders, HC, Patriot, https://a.espncdn.com/i/teamlogos/ncaa/500/107.png
+4D1979, FFFFFF, 69, MA, Northeast.MA;
+
+Fordham, Rams, FOR, Patriot, https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png
+862633, FFFFFF, 62, NY, Northeast.NY;
+
+Lehigh, Mountain Hawks, LEH, Patriot, https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png
+653819, FFFFFF, 58, PA, Northeast.PA;
+
+Lafayette, Leopards, LAF, Patriot, https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png
+7F1322, FFFFFF, 58, PA, Northeast.PA;
+
+Duquesne, Dukes, DUQ, NEC, https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png
+002855, BA0C2F, 61, PA, Northeast.PA;
+
+Robert Morris, Colonials, RMU, NEC, https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png
+002F6C, BA0C2F, 55, PA, Northeast.PA;
+
+Merrimack, Warriors, MRMK, NEC, https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png
+002D62, F2A900, 58, MA, Northeast.MA;
+
+Central Connecticut, Blue Devils, CCSU, NEC, https://a.espncdn.com/i/teamlogos/ncaa/500/2115.png
+00539B, FFFFFF, 57, CT, Northeast.CT;
+
+Drake, Bulldogs, DRKE, Pioneer, https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png
+0054A6, FFFFFF, 61, IA, Midwest.IA;
+
+Davidson, Wildcats, DAV, Pioneer, https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png
+CC0000, 000000, 60, NC, Southeast.NC;
+
+St. Thomas, Tommies, STT, Pioneer, https://a.espncdn.com/i/teamlogos/ncaa/500/2900.png
+510C76, FFFFFF, 64, MN, Midwest.MN;
+
+Dayton, Flyers, DAY, Pioneer, https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png
+CE1141, 004B8D, 58, OH, Midwest.OH;
+
+Morehead State, Eagles, MORE, Pioneer, https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png
+00529B, FFC72C, 55, KY, Southeast.KY;
+
+Florida A&M, Rattlers, FAMU, SWAC, https://a.espncdn.com/i/teamlogos/ncaa/500/50.png
+006747, F58220, 72, FL, Southeast.FL;
+
+Bethune-Cookman, Wildcats, BCU, SWAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2065.png
+8A1538, FFC72C, 60, FL, Southeast.FL;
+
+Grambling State, Tigers, GRAM, SWAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2755.png
+EAAA00, 000000, 64, LA, Southeast.LA;
+
+Jackson State, Tigers, JSU, SWAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2296.png
+002147, FFFFFF, 72, MS, Southeast.MS;
+
+Southern, Jaguars, SUBR, SWAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2582.png
+003DA5, FDB515, 66, LA, Southeast.LA;
+
+Alabama State, Hornets, ALST, SWAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png
+000000, C99700, 60, AL, Southeast.AL;
+
+Alabama A&M, Bulldogs, AAMU, SWAC, https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png
+862633, FFFFFF, 59, AL, Southeast.AL;
